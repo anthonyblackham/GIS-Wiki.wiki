@@ -36,7 +36,9 @@ Once you've added the COGO Fields to your feature class, you can update your fie
 ![updatecogoattributes](https://user-images.githubusercontent.com/10035308/27197311-93707d04-51c2-11e7-93c5-44f0a38faaf8.PNG)
 ![cogotoolbar](https://user-images.githubusercontent.com/10035308/27197304-92b69768-51c2-11e7-88cc-818f3a8303a9.PNG)
 
-- If you get the following warning it's a polyline or something else but you can use the [Split Line at Vertices](http://pro.arcgis.com/en/pro-app/tool-reference/data-management/split-line-at-vertices.htm) tool)
+- If you get the following warning it's a polyline or something else but you can use the [Split Line at Vertices](http://pro.arcgis.com/en/pro-app/tool-reference/data-management/split-line-at-vertices.htm) tool) or you can use the `split into COGO line` tool 
+![splitintocogo](https://user-images.githubusercontent.com/10035308/27201609-269dcc7a-51d3-11e7-9ab4-332f351dbaf8.PNG)
+
 
 ![couldnotupdate](https://user-images.githubusercontent.com/10035308/27197305-92b69d9e-51c2-11e7-912a-fe87233a2c62.PNG)
 
