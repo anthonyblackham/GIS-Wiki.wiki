@@ -36,7 +36,9 @@ The example I'm going to be using is in Oregon based on the Oregon Stateplane No
 
 ### The Legal Description
 
-... assigns a perpetual easement and right of way under and across the following described parcel of land situated in Multnomah County, Oregon being a strip of land six (6) feet in width extending three (3) feet on each side of a center line more particularly described as follows:
+The following is taken from a typical legal description:
+
+"... assigns a perpetual easement and right of way under and across the following described parcel of land situated in Multnomah County, Oregon being a strip of land six (6) feet in width extending three (3) feet on each side of a center line more particularly described as follows:"
 
 ```
 Beginning at a point on the South line of the North 89 feet of Lot 11, PEAKE BROTHERS HOME TRACTS, located in Section 32,
@@ -50,7 +52,7 @@ The legal description has a lot of words, so lets simplify it into just the call
 ```
 N 89-58-53 E 22.97 (the bearing was generated from the property line of my parcel data)
 S 84-35-35 E 91.67
-S 05-32-45 W 65.52
+S 06-32-45 W 65.52
 S 03-24-15 E 57.00
 ```
 
@@ -66,7 +68,44 @@ Assuming you have your respective feature class created with the correct coordin
 
 - Select the traverse icon ![traverse](https://user-images.githubusercontent.com/10035308/27201538-c99954d6-51d2-11e7-85c7-b5f403a7ea72.PNG)
 
+![traverse1](https://user-images.githubusercontent.com/10035308/27201746-a4eb84dc-51d3-11e7-87b8-f3953d4aac8d.PNG)
+
+- Select your basepoint (You can click on a location on a map or type in coordinates)
+
+![basepoint](https://user-images.githubusercontent.com/10035308/27201777-be557fe0-51d3-11e7-955f-a10e2a7e000c.PNG)
+
+Then we start by typing in our direction and distance for each call (see also [ESRI docs](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/creating-new-features/about-creating-a-line-with-the-traverse-window.htm). Once we have finished all of the calls it will look something like this:
+
+![traverse2](https://user-images.githubusercontent.com/10035308/27202040-d550d626-51d4-11e7-804c-75812af49e74.PNG)
+
+![finaltraverse1](https://user-images.githubusercontent.com/10035308/27202806-e0770860-51d7-11e7-937b-1bf29fb41a6c.PNG)
+
+Don't forget we aren't quite finished, since this is a center line and it really is describing a width we need to buffer it out the described 3 feet on either side:
+
+![finaltraverse2](https://user-images.githubusercontent.com/10035308/27202864-180a3cd4-51d8-11e7-8a5b-241935d9b290.PNG)
+
+### Save Traverse 
+
+We can also right click and save as a text file for future reference if we need to reload it, otherwise you can just click finish and it wills save your feature. 
+
+The saved traverse text file looks something like this `traverse.txt`
+
+```
+DT QB
+DU DMS
+SP 7698024.236 681995.698
+DD N89-58-53E 22.97
+DD S84-35-35E 91.67
+DD S6-32-45W 65.52
+DD S3-24-15E 57
+```
+
+DT: quadrant bearing, DU: degrees, minutes, seconds, SP: starting point (x,y), DD direction/distance (FT) You can also right click in the traverse window and load the above text file
+
 ### Load Traverse From Sketch
 
 If you want to generate a traverse based on something that you have drawn you can select your feature, right click and select `edit vertices`, then within the traverse window you can right click and select `load traverse from sketch` and it will generate calls for all of the lines. This is by no means a replacement for an actual survey but it can help give you context.
+
+
+
 
