@@ -7,6 +7,9 @@ I'm going to assume you know how to create a line feature class and that you've 
 You have your line you want to label with survey calls. First we need to add COGO attributes.
 - Open ArcCatalog
 - Go to the top `Customize` toolbar and choose `Customize Mode`
+
+![customize](https://user-images.githubusercontent.com/10035308/27197307-9320d2a4-51c2-11e7-8e9b-c8b61982b4b3.PNG)
+
 - Click `New` and name it `COGO`
 - Select the `Commands` tab and search for `COGO`
 - Drag the `Create COGO Fields` to the COGO toolbar you created
@@ -28,12 +31,18 @@ You have your line you want to label with survey calls. First we need to add COG
 Once you've added the COGO Fields to your feature class, you can update your fields with the COGO Tools toolbar.
 
 - Select the Lines you want to add COGO attributes to
-- Click the `Update COGO Attributes` button (it may give you a warning if its a polyline but you can use the [Split Line at Vertices](http://pro.arcgis.com/en/pro-app/tool-reference/data-management/split-line-at-vertices.htm) tool)
+- Click the `Update COGO Attributes` button 
+
 ![updatecogoattributes](https://user-images.githubusercontent.com/10035308/27197311-93707d04-51c2-11e7-93c5-44f0a38faaf8.PNG)
 ![cogotoolbar](https://user-images.githubusercontent.com/10035308/27197304-92b69768-51c2-11e7-88cc-818f3a8303a9.PNG)
 
+- If you get the following warning it's a polyline or something else but you can use the [Split Line at Vertices](http://pro.arcgis.com/en/pro-app/tool-reference/data-management/split-line-at-vertices.htm) tool)
+
+![couldnotupdate](https://user-images.githubusercontent.com/10035308/27197305-92b69d9e-51c2-11e7-912a-fe87233a2c62.PNG)
+
 This is what my drawing looks like now:
 
+![finalnolabel](https://user-images.githubusercontent.com/10035308/27197308-932708a4-51c2-11e7-9180-715f88aa3200.PNG)
 
 ### Label COGO Fields
 
@@ -49,14 +58,10 @@ This is what my drawing looks like now:
 
 ![lableexpression](https://user-images.githubusercontent.com/10035308/27197309-933d55b4-51c2-11e7-9984-df8b5854ea9b.PNG)
 
-- In placement properties for the maplex engine choose street address placement without stacking labels.
+- In placement properties for the maplex engine I chose street address placement without stacking labels. You can play with the labeling to find out what will work best for the layout of your own map.
 
 ![final](https://user-images.githubusercontent.com/10035308/27197306-93139a4e-51c2-11e7-8e50-3562350318ea.PNG)
 
-
-
-![couldnotupdate](https://user-images.githubusercontent.com/10035308/27197305-92b69d9e-51c2-11e7-912a-fe87233a2c62.PNG)
-![customize](https://user-images.githubusercontent.com/10035308/27197307-9320d2a4-51c2-11e7-8e9b-c8b61982b4b3.PNG)
 
 
 
