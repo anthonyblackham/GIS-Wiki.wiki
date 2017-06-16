@@ -20,4 +20,4 @@ You can cast your non-string field as a string as part of the join so you won't 
 "".join([str(i) for i in [!field1!, !field2!, !field3!] if i])
 ```
 
-Whatever is set inside the first parentheses is defined as your delimiter, so if you want each field to be separated by spaces, add a space.
+Whatever is set inside the first quotation marks is defined as your delimiter, so if you want each field to be separated by spaces, add a space.
