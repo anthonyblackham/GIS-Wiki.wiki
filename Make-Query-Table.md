@@ -42,6 +42,8 @@ From Table (1) to Table (2) you can see doc1 applies to two properties (one to m
 
 - `Catalog` >> `System Toolboxes` >> `Data Management Tools` >> `Layers and Table Views` >> `Make Query Layer` (or you can just search for Make Query Layer, its faster)
 
+_You'll notice that the expression field doesn't have quotation marks like all the examples on ESRI. For some reason the expression only works if it DOESN'T have quotation marks._
+
 ![make query table](https://user-images.githubusercontent.com/10035308/27234470-12586fc8-5272-11e7-9284-2921747e20cf.PNG)
 
 This is the original properties layer:
