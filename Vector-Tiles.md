@@ -24,6 +24,11 @@ There are a few different tools for generating mbtiles:
 
 Mapbox and tippecanoe seem to require geojson files as a prerequisite so you'll need to convert your GIS data to that format before you convert them to mbtiles
 
+Online GeoJSON converters:
+
+- [togeojson](https://mapbox.github.io/togeojson/)
+- [Ogre](http://ogre.adc4gis.com/)
+
 In theory you can also merge layers together with tippecanoe
 
 ```
