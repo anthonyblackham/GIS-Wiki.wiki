@@ -41,6 +41,8 @@ the Qtiles plugin converts whatever data you have loaded into mbtiles.
 
 Now that you have a few mbtiles layers you can merge them with [mbutil](https://github.com/mapbox/mbutil) by following [this guide](https://jeromegagnonvoyer.wordpress.com/2015/08/06/merging-multiple-mbtiles-together/)
 
+It seems [Landez](https://github.com/makinacorpus/landez#blend-tiles-together) may also be an option but it may be a mashup with a transparency
+
 Once they are merged if they worked properly you should have a custom basemap with your own layers that can be loaded on your fancy mobile device.
 
 But if you want my opinion GeoPackage is a better standard for offline caches of GIS data.
