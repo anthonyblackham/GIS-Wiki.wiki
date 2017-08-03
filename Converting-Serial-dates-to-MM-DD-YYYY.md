@@ -66,6 +66,8 @@ Skipped Centuries: 20-5 = 15
 
 So based on the tropical year we gain `484.38 days` and when we counter in leap years we skip `485 days`.  so `485-484.38 = .62` which means after 2000 years we are `.62 days` ahead or `14.88 hours` or `892.8 minutes` or `53568 seconds` which means that on average we are only gaining `.073 seconds per day`. You can also factor in earth slowing its rotation and other astronomical and geological factors but generally speaking that's not terrible odds. There are even more detailed models that incorporate leap seconds but most people aren't going to live long enough to see the .073 seconds add up to anything significant so I doubt most people care enough to change the Gregorian Calendar model.  
 
+Granted as complicated as this may seems its actually a vast oversimplification by omitting political details. If you really want to understand the history and politics behind modern society's use of calendars the [Perpetual Calendar](http://norbyhus.dk/calendar.php) is a good place to start.
+
 The history of time is important to understand so we can understand what is happening with the dates in different packages of software:
 
 ## Software Nuances
