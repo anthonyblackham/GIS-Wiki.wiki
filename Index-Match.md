@@ -41,3 +41,5 @@ If you did it correctly it should look something like this:
 | 12E1B -3800 | doc3       |    85      |
 | 12E1B -3800 | doc4       |    83      |
 | 12E1B -3900 | doc5       |    81      |
+
+As an aside you can also use vlookup which has a simpler syntax but also has more limitations
