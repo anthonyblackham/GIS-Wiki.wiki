@@ -11,3 +11,6 @@ Or maybe you have a bunch of points for landowners but you want to get the parce
 
 If everything went according to plan you'll have your point layer with the underlying property's attributes.
 
+There are also some obscure methods for one to many joins that could be useful in some circumstances as described here:
+
+https://esriaustraliatechblog.wordpress.com/2015/06/22/spatial-joins-hidden-trick-or-how-to-transfer-attribute-values-in-a-one-to-many-relationship/
