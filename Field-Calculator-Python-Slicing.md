@@ -28,3 +28,10 @@ Return characters 2 and 3:
 !field![1:3]
 ```
 Result: `YT`
+
+Remove last two characters:
+```
+!field![:-2]
+```
+Result: `PYTH`
+
