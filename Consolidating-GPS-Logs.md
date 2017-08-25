@@ -2,11 +2,10 @@ GPS logs can be helpful in developing access routes and roads, but it is often i
 
 ### Consolidate Feature classes
 
-If you have multiple logs on multiple feature classes you'll want to copy all of them into the same feature class.
+- Merge multiple features classes into the same feature class
 
-Once they are consolidated into the same feature class you'll want to simplify the overlaps.
+- Dissolve so any overlaps are taken care of.
 
-- use the integrate tool to merge multiple overlapping lines. I used 35 feet as my tolerance, but adapt to your level of detail.
+- Multipart to Single Part to create single parts for the next step
 
-You may have to dissolve your roads and then do a multipart to singlepart conversion.
-
+- Integrate to consolidate multiple lines into one (I used a 35 ft threshold)
