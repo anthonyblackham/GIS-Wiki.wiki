@@ -4,8 +4,6 @@ GPS logs can be helpful in developing access routes and roads, but it is often i
 
 - Merge multiple features classes into the same feature class
 
-- Dissolve so any overlaps are taken care of.
-
-- Multipart to Single Part to create single parts for the next step
+- Dissolve so any overlaps are taken care of. (make sure it isn't a multipart)
 
 - Integrate to consolidate multiple lines into one (I used a 35 ft threshold)
