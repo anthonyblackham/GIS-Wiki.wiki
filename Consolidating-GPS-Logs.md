@@ -2,8 +2,10 @@ GPS logs can be helpful in developing access routes and roads, but it is often i
 
 ### Consolidate Feature classes
 
-- Merge multiple features classes into the same feature class
+- `Merge` multiple features classes into the same feature class
 
-- Dissolve so any overlaps are taken care of. (make sure it isn't a multipart)
+- `Dissolve` so any overlaps are taken care of.
 
-- Integrate to consolidate multiple lines into one (I used a 35 ft threshold)
+- `Integrate` to consolidate multiple lines into one (I used a 35 ft threshold)
+
+- If you turned your lines into multiparts with dissolve, you can use `multipart to single part` to split them back into individual segments.
