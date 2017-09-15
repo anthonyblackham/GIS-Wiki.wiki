@@ -7,6 +7,8 @@ The following is a simplified explanation of the formula:
 
 So lets say for example that I have `Table A` that is missing the Parcel ID
 
+### Table A:
+
 | PARCELNUM   | DOCUMENTID | PARCELID |
 |-------------|------------|----------|
 | 12E1B -3600 | doc1       |          |
@@ -16,6 +18,8 @@ So lets say for example that I have `Table A` that is missing the Parcel ID
 | 12E1B -3900 | doc5       |          |
 
 I have `Table B` which has the `PARCELID` field, and I am using the `DOCUMENTID` to link the `PARCELID` field
+
+### Table B:
 
 | DOCUMENTID | PARCELID |
 |------------|----------|
