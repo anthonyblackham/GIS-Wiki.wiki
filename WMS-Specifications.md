@@ -8,4 +8,9 @@ If one wants to have more flexibility with WMS data their best course of action 
 
 You'll first have to check if GetFeatureInfo is enabled. If so then an idea (albeit a very costly idea) would be to get the bounding box for the map, then generate a script to request attributes on a pixel by pixel basis, compare the results for unique values and then convert that raster grid to a vector and join the unique attributes to the features based on the encoded objectid. I imagine it would be taxing on some people's servers to send thousands/millions of requests so this really is a terrible idea but an interesting one nonetheless as a proof of concept. The other idea would be to delve further into the WMS specification and see if there is a way to pull out encoded values for features/layers based on their bounding boxes or vector values so you aren't querying every single pixel in the tiles. 
 
+This is essentially the crux of my question:
+
+https://gis.stackexchange.com/questions/212313/how-does-getfeatureinfo-work-on-a-wms
+
+and I'm thinking there may be a more direct function than querying every pixel. assuming get featureinfo works, using the identify function, it will not only include the attributes but it also highlights/flashes the feature queried. If there is a way we could create a plugin or find a way to manipulate the client to pull both the bounding info and attribute info into an edit session to create features from that query, as long as you had a grid to query each feature you could have the map drawn for you.
 
