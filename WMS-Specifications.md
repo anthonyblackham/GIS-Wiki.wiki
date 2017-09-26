@@ -19,3 +19,7 @@ The other idea is to just include a web based script in order to scrape data. As
 http://blog.dornea.nu/2015/06/22/decode-adobe-flex-amf-protocol/
 
 Otherwise it yields a 6000 character hash which is not useful. This might also be a solution https://www.jamesward.com/2010/07/07/amf-js-a-pure-javascript-amf-implementation/
+
+or.. you could just go straight to the source and query it directly: eg
+
+http://65.183.210.212:6080/arcgis/rest/services/LiveMaps/AssessorMap/MapServer/0/query?where=&text=&objectIds=1&time=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&outFields=OBJECTID%2C+PARCNO%2C+SOURCE%2C+ACCOUNTNO%2C+NBHD%2C+NBHD_DESCRIPTION%2C+USE_CODE%2C+USE_CODE_DESCRIPTION%2C+TAXCODE%2C+TAX_STATUS%2C+MAP_NUMBER%2C+CONTRACT_PURCHASER%2C+ABBR_LEGAL%2C+DEED_HOLDER_NAME%2C+DEED_HOLDER_ADDRESS_1%2C+DEED_HOLDER_ADDRESS_2%2C+DEED_HOLDER_CITY%2C+DEED_HOLDER_STATE%2C+DEED_HOLDER_ZIPCODE%2C+SITUS_STREET_NUMBER%2C+SITUS_STREET_DIRECTION%2C+SITUS_STREET_NAME%2C+SITUS_STREET_SUFFIX%2C+SITUS_STREET_UNIT%2C+SITUS_CITY%2C+SITUS_ZIP_CODE%2C+LAND_ASSESSED_VALUE%2C+LAND_MARKET_VALUE%2C+IMPR_MARKET_VALUE%2C+IMPR_ASSESSED_VALUE%2C+ACRES_MARKET%2C+ACRES_TOTAL%2C+DIVISION&returnGeometry=true&maxAllowableOffset=&geometryPrecision=&outSR=&returnIdsOnly=false&returnCountOnly=false&orderByFields=&groupByFieldsForStatistics=&outStatistics=&returnZ=false&returnM=false&gdbVersion=&returnDistinctValues=false&f=pjson
