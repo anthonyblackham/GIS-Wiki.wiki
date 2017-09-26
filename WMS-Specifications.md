@@ -14,3 +14,8 @@ https://gis.stackexchange.com/questions/212313/how-does-getfeatureinfo-work-on-a
 
 and I'm thinking there may be a more direct function than querying every pixel. assuming get featureinfo works, using the identify function, it will not only include the attributes but it also highlights/flashes the feature queried. If there is a way we could create a plugin or find a way to manipulate the client to pull both the bounding info and attribute info into an edit session to create features from that query, as long as you had a grid to query each feature you could have the map drawn for you.
 
+The other idea is to just include a web based script in order to scrape data. Assuming the frontend for the request is some flex based knickknackery looking into the debugging tools sends a request based on an xy value. which in this projection is represented in units of meters but I imagine there is some sort of backend code that converts the x y pixel value on your screen to the x y pixel/meter value on the map. The server receives this requests, finds out where you selected, runs an intersect of sorts with the data and then sends back the attributes for the feature you clicked... in the form of an AMF file which is thanks to our lovely dead software flex. there is a package that may help with decoding it:
+
+http://blog.dornea.nu/2015/06/22/decode-adobe-flex-amf-protocol/
+
+Otherwise it yields a 6000 character hash which is not useful. This might also be a solution https://www.jamesward.com/2010/07/07/amf-js-a-pure-javascript-amf-implementation/
