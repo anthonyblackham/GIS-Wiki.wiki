@@ -47,6 +47,6 @@ powershell -ExecutionPolicy ByPass -File script.ps1
 ### Merging Text files from the command line:
 
 ```
-for %f in (*.txt) do type "%f" >> output.txt
+for %f /f in (*.txt) do type "%f" >> output.txt
 ```
 
