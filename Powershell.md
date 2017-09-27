@@ -1,3 +1,5 @@
+### Downloading files from the web using a list of URLS
+
 Since I'm handicapped by not having linux in some environments I'm working on equivalent workflows to automate/script stuff. This brings me to powershell. 
 
 I have a list of URLS and I want to download them incrementally.
@@ -42,4 +44,9 @@ Solution:
 powershell -ExecutionPolicy ByPass -File script.ps1
 ```
 
+### Merging Text files from the command line:
+
+```
+for %f in (*.txt) do type "%f" >> output.txt
+```
 
