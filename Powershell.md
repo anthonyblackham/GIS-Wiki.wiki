@@ -23,8 +23,8 @@ So a complete version would be `scripts.ps1`:
 ```
 $down = New-Object "System.Net.WebClient"
 $i = 1
-Get-Content "F:\urls.txt" | Foreach-Object {
-    $down.DownloadFile($_, ('test' + $i++ +'.txt'))
+Get-Content "F:\downloads\urls.txt" | Foreach-Object {
+    $down.DownloadFile($_, [string]$i++ +'.txt')
 }
 ```
 
