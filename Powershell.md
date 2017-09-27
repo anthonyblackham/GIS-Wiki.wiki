@@ -16,6 +16,22 @@ Get-Content urls.txt
 ```
 to print the list of your urls and then you'll need to pass that through a download loop
 
+So a complete version would be `scripts.ps1`:
+
+```
+$down = New-Object "System.Net.WebClient"
+$i = 1
+Get-Content "F:\urls.txt" | Foreach-Object {
+    $down.DownloadFile($_, ('test' + $i++ +'.txt'))
+}
+```
+
+Supposedly if you have a newer version (>3.0) of powershell this is simpler, you can check your version with `$PSVersionTable`:
+
+```
+Get-Content urls.txt | ForEach-Object {Invoke-WebRequest $_ -OutFile $(Split-Path $_ -Leaf)}
+```
+
 If running a powerscript yields:
 
 `File F:\script.ps1 cannot be loaded because the execution of scripts is disabled on this system.`
