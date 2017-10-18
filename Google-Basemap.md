@@ -28,3 +28,11 @@ http://mt1.google.com/vt/lyrs=s,h&x={col}&y={row}&z={level}
 
 http://mt1.google.com/vt/lyrs=h&x={col}&y={row}&z={level}
 
+
+h = roads only
+m = standard roadmap
+p = terrain
+r = somehow altered roadmap
+s = satellite only
+t = terrain only
+y = hybrid
