@@ -12,8 +12,10 @@ elseif ([Type]="Culvert") then
   FindLabel ="<CLR red='0' green='0' blue='255'>" &[Comments]&"</CLR>"
 elseif ([Type]="Gate") then
   FindLabel ="<CLR red='132' green='0' blue='168'>" &[Comments]&"</CLR>"
+else
+  FindLabel = "<CLR red='132' green='0' blue='168'>" &[Comments]&"</CLR>"
 end if
 End Function
 ```
 
-Basically if the type is a certain field, we define the comments field for that type to be the same colour as defined in the symbology. You can set it for as many fields as you like.
+Basically if the type is a certain field, we define the comments field for that type to be the same colour as defined in the symbology. You can set it for as many fields as you like. Then the last else should cover for anything else you don't define.
