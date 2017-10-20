@@ -17,9 +17,9 @@ http://mt1.google.com/vt/lyrs=s&x={col}&y={row}&z={level}
 
 **Satellite (Hybrid):**
 
-http://mt1.google.com/vt/lyrs=s,h&x={col}&y={row}&z={level}
-
 http://mt1.google.com/vt/lyrs=y&x={col}&y={row}&z={level}
+
+http://mt1.google.com/vt/lyrs=s,h&x={col}&y={row}&z={level}
 
 **Terrain:**
 
@@ -33,6 +33,10 @@ http://mt1.google.com/vt/lyrs=p&x={col}&y={row}&z={level}
 
 http://mt1.google.com/vt/lyrs=m&x={col}&y={row}&z={level}
 
+**Streets (Simplified):**
+
+http://mt1.google.com/vt/lyrs=r&x={col}&y={row}&z={level}
+
 **Labels:**
 
 http://mt1.google.com/vt/lyrs=h&x={col}&y={row}&z={level}
@@ -41,13 +45,13 @@ http://mt1.google.com/vt/lyrs=h&x={col}&y={row}&z={level}
 
 Notes from https://www.codeproject.com/Articles/14793/How-Google-Map-Works
 
-- h = roads only
+- h = roads/labels only
 - m = standard roadmap
-- p = terrain
-- r = somehow altered roadmap
-- s = satellite only
+- r = simplified roadmap
 - t = terrain only
-- y = hybrid
+- p = terrain (hybrid)
+- s = satellite only
+- y = satellite (hybrid)
 
 Maps?:
 
