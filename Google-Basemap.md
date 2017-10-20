@@ -52,15 +52,21 @@ Notes from https://www.codeproject.com/Articles/14793/How-Google-Map-Works
 Maps?:
 
 http://mt0.google.com/mt?n=404&v=&x=0&y=0&zoom=16
+
 http://mt1.google.com/mt?n=404&v=&x=1&y=0&zoom=16
+
 http://mt2.google.com/mt?n=404&v=&x=0&y=1&zoom=16
+
 http://mt3.google.com/mt?n=404&v=&x=1&y=1&zoom=16
 
 Satellite?:
 
 http://kh0.google.com/kh?n=404&v=8&t=tq
+
 http://kh1.google.com/kh?n=404&v=8&t=tr
+
 http://kh2.google.com/kh?n=404&v=8&t=ts
+
 http://kh3.google.com/kh?n=404&v=8&t=tt
 
 Alternate sources:
