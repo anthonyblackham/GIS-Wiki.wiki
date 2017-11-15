@@ -20,7 +20,8 @@ There are many types and sources of elevation data.
 - Lidar (3 FT)
   - Oregon Lidar Download (https://gis.dogami.oregon.gov/lidarviewer/)
   - Point cloud data: (ftp://lidar.engr.oregonstate.edu/)
-  - Metro Point Cloud Data: (https://coast.noaa.gov/htdata/lidar2_z/geoid12b/data/6377/)
+  - Metro Point Cloud Data: (https://coast.noaa.gov/htdata/lidar2_z/geoid12b/data/6377/) or 
+    https://coast.noaa.gov/dataviewer/
 
 ### Hydrology Model:
 
