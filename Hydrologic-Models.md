@@ -38,6 +38,10 @@ Once you've acquired your data you can run geoprocesses provided that you have t
 - Stream to Feature
   - Stream Order
   - Flow Direction
+    - expression grid code <> 1, 2, 3
+    - Colour ramp blue
+- Basin
+- Raster to Polygon
 
 ESRI also has proprietary [geoprocessing tools](http://www.arcgis.com/home/item.html?id=5314c23c24484c68ac961f8772be813b) for calculating watersheds and downstream traces. It uses the NED from the USGS as their primary data source though there are others as well.
 
