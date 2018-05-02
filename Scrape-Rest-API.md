@@ -26,7 +26,9 @@ You can get a list of object ID's with:
 
 eg: 
 
-`http://mtbachelor.co.washington.or.us/arcgiswa2/rest/services/LUT_ECS/Web_taxlots/MapServer/0query?where=1%3D1&returnIdsOnly=true&f=pjson`
+```
+http://mtbachelor.co.washington.or.us/arcgiswa2/rest/services/LUT_ECS/Web_taxlots/MapServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson
+```
 
 If you want to scrape a web service and it has a limit a "simple" method is to generate a list of all object ID's, cut into chunks of 1000, query those chunks of 1000, then mash results together.
 
