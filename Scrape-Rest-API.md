@@ -2,6 +2,42 @@ There are a lot of GIS services online that have public REST endpoints, this dat
 
 *obligatory check legal standing of data before use etc. etc.
 
+### Basic Overview
+
+A simple manual method for loading data:
+
+- assumes objects are queryable and return a geometry
+- assumes 1000 feature limit
+
+Rest API's follow this format:
+
+serviceURL = "http://website.com/rest/services"
+serviceMap = "/layers/MapServer/"
+serviceLayerID = "0"
+serviceMaxRequest = 1000
+
+A real example would be something like:
+
+`http://mtbachelor.co.washington.or.us/arcgiswa2/rest/services/LUT_ECS/Web_taxlots/MapServer/0`
+
+You can get a list of object ID's with:
+
+`query?where=1%3D1&returnIdsOnly=true&f=pjson`
+
+eg: 
+
+`http://mtbachelor.co.washington.or.us/arcgiswa2/rest/services/LUT_ECS/Web_taxlots/MapServer/0query?where=1%3D1&returnIdsOnly=true&f=pjson`
+
+If you want to scrape a web service and it has a limit a "simple" method is to generate a list of all object ID's, cut into chunks of 1000, query those chunks of 1000, then mash results together.
+
+This is an example of one of those 1000 chunks generating a geojson: 
+
+```
+http://mtbachelor.co.washington.or.us/arcgiswa2/rest/services/LUT_ECS/Web_taxlots/MapServer/0/query?where=CID%3E%3D11753000+AND+CID%3C%3D11754000&text=&objectIds=&time=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&outFields=&returnGeometry=true&returnTrueCurves=false&maxAllowableOffset=&geometryPrecision=&outSR=&returnIdsOnly=false&returnCountOnly=false&orderByFields=&groupByFieldsForStatistics=&outStatistics=&returnZ=false&returnM=false&gdbVersion=&returnDistinctValues=false&resultOffset=&resultRecordCount=&f=geojson
+```
+
+### Tools/Scripts
+
 There are a myriad of tools/scripts people have come up with.
 
 [https://github.com/crackernutter/EsriRESTScraper](https://github.com/crackernutter/EsriRESTScraper)
