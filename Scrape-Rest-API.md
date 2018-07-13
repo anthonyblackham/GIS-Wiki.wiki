@@ -107,6 +107,61 @@ arcpy.Merge_management(fslist, outdata)
 print "Done!"
 ```
 
+If it crashes for whatever reason because the filesystem is too large you can use this script:
+
+```
+import arcpy
+import urllib2
+import json
+
+# Setup
+arcpy.env.overwriteOutput = True
+baseURL = “https://gis.nassaucountyny.gov/arcgis/rest/services/ncgis/MapServer/13”
+fields = “*”
+outdata = “C:/temp/data.gdb/ncgis_parcels”
+
+# Get record extract limit
+urlstring = baseURL + “?f=json”
+j = urllib2.urlopen(urlstring)
+js = json.load(j)
+maxrc = int(js[“maxRecordCount”])
+print “Record extract limit: %s” % maxrc
+
+# Get object ids of features
+where = “1=1”
+urlstring = baseURL + “/query?where={}&returnIdsOnly=true&f=json”.format(where)
+j = urllib2.urlopen(urlstring)
+js = json.load(j)
+idfield = js[“objectIdFieldName”]
+idlist = js[“objectIds”]
+idlist.sort()
+numrec = len(idlist)
+print “Number of target records: %s” % numrec
+
+# Gather features
+print “Gathering records…”
+merge_list = []
+for i in range(0, numrec, maxrc):
+  torec = i + (maxrc – 1)
+  if torec > numrec:
+    torec = numrec – 1
+  fromid = idlist[i]
+  toid = idlist[torec]
+  where = “{} >= {} and {} <= {}".format(idfield, fromid, idfield, toid)
+  print " {}".format(where)
+  urlstring = baseURL + "/query?where={}&returnGeometry=true&outFields={}&f=json".format(where,fields)
+  fs = arcpy.FeatureSet()
+  fs.load(urlstring)
+  tempdata = outdata + str(i)
+  print " Copying features…"
+  arcpy.CopyFeatures_management(fs, tempdata)
+  merge_list.append(tempdata)
+
+# Save features
+print "Saving features…"
+arcpy.Merge_management(merge_list, outdata)
+print "Done!"
+```
 
 ### Install ijson dependency
 
