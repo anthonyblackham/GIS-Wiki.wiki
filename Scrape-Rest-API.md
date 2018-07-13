@@ -12,8 +12,11 @@ A simple manual method for loading data:
 Rest API's follow this format:
 
 serviceURL = "http://website.com/rest/services"
+
 serviceMap = "/layers/MapServer/"
+
 serviceLayerID = "0"
+
 serviceMaxRequest = 1000
 
 A real example would be something like:
