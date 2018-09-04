@@ -14,7 +14,7 @@ Syntax:
 - **Lookbehind(Negative)**: (?<!`insertsearchtermhere`)
 
 
-#### Advanced example:
+#### Advanced examples:
 
 Lets say I have some rows that use `#` as a delimiter but also use `#` in the text:
 
@@ -40,4 +40,12 @@ Replacing the resulting selected text with nothing results in:
 
 ```
 Look at Document #3
+```
+
+Another example:
+
+Lets say I want to only delete 0's that are at the beginning of the line I'd do:
+
+```
+(?!=^)0
 ```
