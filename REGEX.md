@@ -47,5 +47,5 @@ Another example:
 Lets say I want to only delete 0's that are at the beginning of the line I'd do:
 
 ```
-(?!=^)0
+(?=^)0
 ```
