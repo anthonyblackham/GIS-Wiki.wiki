@@ -14,6 +14,11 @@ Tools:
 
 Networks Plugin:
 
-Split line along point layer using "Connect Nodes to Lines"
+Split line along Stops point layer using "Connect Nodes to Lines"
+
+QChainage Plugin:
+
+Advanced >> Divide Feature into __ Parts
+
 
 
