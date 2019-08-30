@@ -35,6 +35,12 @@ I want the field from `Table B`, Column B (`PARCELID`) to be populated into `Tab
 =INDEX(Sheet2!$B$2:$B$6,MATCH(B2,Sheet2!$A$2:$A$6,0))
 ```
 
+You can also handle errors with something like this:
+
+```
+=IFERROR((Sheet2!$B$2:$B$6,MATCH(B2,Sheet2!$A$2:$A$6,0))&"","")
+```
+
 If you did it correctly it should look something like this:
 
 
