@@ -140,7 +140,7 @@ print "Number of target records: %s" % numrec
 
 # Gather features
 print "Gathering records..."
-fs = dict()
+merge_list = []
 for i in range(0, numrec, maxrc):
  torec = i + (maxrc - 1)
  if torec > numrec:
