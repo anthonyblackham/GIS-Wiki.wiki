@@ -4,6 +4,7 @@ Beta Web Viewer Limitations:
 
 - No nested groups, (Group layers are only one level deep)
 - No related tables
+- Can only add individual map service layers, not fully published map services
 
 Experience Builder Limitations:
 
