@@ -11,3 +11,5 @@ https://github.com/kaerosen/tilemaps
 https://www.gislounge.com/data-visualization-strategies-using-tile-grid-maps/
 
 http://datavizcatalogue.com/blog/chart-combinations-tile-grid-maps/
+
+https://gistbok.ucgis.org/bok-topics/2017-quarter-04/cartograms
