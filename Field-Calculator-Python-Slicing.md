@@ -35,3 +35,16 @@ Remove last two characters:
 ```
 Result: `PYTH`
 
+Remove everything before first space:
+
+```
+' '.join(!TAXAPN!.split(' ')[1:])
+```
+
+Remove everything after first space:
+
+```
+' '.join(!TAXAPN!.split(' ')[:1])
+```
+
+
